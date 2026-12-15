@@ -73,9 +73,8 @@ a { color: inherit; }
 
 nav.tabs { display: flex; flex-wrap: wrap; gap: 2px 22px; }
 nav.tabs a {
-  font-size: 11.5px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase;
+  font-family: "Times New Roman", Times, serif; font-size: 14px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase;
   text-decoration: none; color: var(--navy); padding-block: 6px; border-bottom: 2px solid transparent;
-  text-shadow: 0 2px 4px rgba(13, 43, 69, .28);
 }
 nav.tabs a:hover { color: var(--red); }
 nav.tabs a[aria-current="page"] { border-bottom-color: var(--red); color: var(--red); }
@@ -159,21 +158,21 @@ nav.tabs a[aria-current="page"] { border-bottom-color: var(--red); color: var(--
 .hero .bigstar { position: absolute; z-index: -1; left: -6%; top: 50%; width: min(48vw, 70svh); height: min(48vw, 70svh); transform: translateY(-50%) rotate(-8deg); fill: var(--navy); opacity: .05; }
 
 .hero-grid {
-  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(14px, 3svh, 30px) clamp(20px, 5vw, 80px);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(10px, 2svh, 24px) clamp(20px, 5vw, 80px);
   align-items: center;
 }
 .stack { margin: 0; font-family: var(--display); font-weight: 400; line-height: .84; color: var(--navy); display: grid; justify-items: start; }
-.stack .the { font-size: min(8vw, 7.2svh); }
-.stack .art { font-size: min(19vw, 17.5svh); color: var(--red); margin-top: -.04em; text-shadow: 3px 3px 0 rgba(13, 43, 69, .12); }
+.stack .the { font-size: min(8vw, 6.4svh); }
+.stack .art { font-size: min(19vw, 13.4svh); color: var(--red); margin-top: -.04em; text-shadow: 3px 3px 0 rgba(13, 43, 69, .12); }
 .stack .of { font-size: min(4.4vw, 4svh); display: flex; align-items: center; gap: 12px; margin: .1em 0 .14em; }
 .stack .of i { display: block; width: min(12vw, 11svh); height: 3px; background: var(--navy); }
-.stack .culture { font-size: min(14.5vw, 14svh); }
+.stack .culture { font-size: min(14.5vw, 10.8svh); }
 .byline { margin: min(2.6svh, 22px) 0 4px; font-family: var(--serif); font-size: clamp(13px, min(2vw, 2.4svh), 21px); letter-spacing: .26em; text-transform: uppercase; color: var(--navy); }
 .inspired { margin: 0; font-size: clamp(9px, 1.4svh, 11px); letter-spacing: .3em; text-transform: uppercase; color: var(--stone); }
 
 .cover-wrap { position: relative; isolation: isolate; justify-self: end; display: flex; align-items: flex-end; gap: clamp(10px, 1.6vw, 16px); }
 .hero .crop.cover {
-  --ch: clamp(220px, 50svh, 450px);
+  --ch: clamp(200px, 37svh, 450px);
   height: var(--ch); width: calc(var(--ch) * 836 / 1228);
   box-shadow: 0 2px 0 rgba(0,0,0,.08), 22px 30px 44px -14px rgba(11, 11, 11, .55);
 }
@@ -188,7 +187,7 @@ nav.tabs a[aria-current="page"] { border-bottom-color: var(--red); color: var(--
 .cover-tag small { font-family: var(--label); font-size: 9px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; opacity: .85; }
 
 /* Floating countdown: no panel; only the date sits on a plate */
-.launch { grid-column: 1 / -1; justify-self: center; display: grid; justify-items: center; text-align: center; gap: min(1.8svh, 16px); }
+.launch { grid-column: 1 / -1; justify-self: center; display: grid; justify-items: center; text-align: center; gap: min(1.2svh, 10px); }
 .launch .when { margin: 0; display: flex; align-items: center; gap: 14px; }
 .launch .plate {
   padding: 8px 18px; background: var(--navy); color: var(--cream);
@@ -495,7 +494,15 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
 /* ---------- Sold out ---------- */
 .sold-stamp { position: absolute; z-index: 2; right: -9%; top: 5%; transform: rotate(9deg); white-space: nowrap; padding: 6px 16px; border: 4px double var(--red); background: rgba(242, 230, 213, .92); color: var(--red); font-family: var(--display); font-size: clamp(26px, 5svh, 52px); line-height: 1; letter-spacing: .06em; box-shadow: 0 10px 20px -10px rgba(0, 0, 0, .5); pointer-events: none; }
 .cover-hold { position: relative; justify-self: center; }
-.launch .sold-big { margin: 0; font-family: var(--display); font-size: clamp(56px, 11svh, 120px); line-height: .85; letter-spacing: .02em; color: var(--red); text-shadow: 0 10px 18px rgba(13, 43, 69, .22); }
+.launch .sold-big { margin: 0; font-family: var(--display); font-size: clamp(50px, 8.2svh, 104px); line-height: .85; letter-spacing: .02em; color: var(--red); text-shadow: 0 10px 18px rgba(13, 43, 69, .22); }
+.app-count { display: grid; justify-items: center; gap: 8px; margin-top: min(1.2svh, 10px); padding: 9px clamp(16px, 3vw, 34px) 8px; border-block: 1px solid var(--rule); }
+.ac-label { margin: 0; display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-style: italic; font-size: clamp(14px, 2svh, 17px); color: var(--navy); }
+.ac-label .star { width: 14px; height: 14px; fill: var(--red); }
+.app-count .unit .n { font-size: clamp(28px, 4.6svh, 50px); text-shadow: none; }
+.app-count .units .colon { font-size: clamp(24px, 4.4svh, 44px); }
+.ac-date { font-size: 10.5px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; text-decoration: none; color: var(--red); }
+.ac-date:hover { color: var(--navy); }
+.app-count.open .units { display: none; }
 .launch .sold-sub { margin: 0; font-size: clamp(10px, 1.5svh, 12px); font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--navy); }
 .btn.sold, .btn.sold:hover { background: var(--ink); border-color: var(--ink); cursor: default; }
 .thanks { scroll-margin-top: calc(var(--head-h) + 8px); border-top: 1px solid var(--rule); background: rgba(255, 255, 255, .22); }
@@ -512,7 +519,7 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
 .letter .sig span b { color: var(--red); font-weight: 400; }
 @media (max-width: 560px) {
   nav.tabs { gap: 2px 14px; }
-  nav.tabs a { font-size: 10.5px; letter-spacing: .13em; }
+  nav.tabs a { font-size: 12.5px; letter-spacing: .08em; }
   .byline { letter-spacing: .12em; }
   .inspired { letter-spacing: .16em; }
   .hero .sold-stamp { font-size: 17px; padding: 4px 9px; border-width: 3px; right: -12%; }
@@ -598,6 +605,19 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
           <p class="when"><span class="flagbar"></span><span class="plate">Released December 15, 2026</span><span class="flagbar"></span></p>
           <p class="sold-big">Sold Out</p>
           <p class="sold-sub">All 5,000 copies · Thank you</p>
+          <div class="app-count">
+            <p class="ac-label"><svg class="star" aria-hidden="true"><use href="#star"/></svg><span data-ac-label>Visionary Award applications open in</span></p>
+            <div class="units" data-countdown aria-hidden="true">
+              <div class="unit"><span class="n" data-d>00</span><span class="u">Days</span></div>
+              <span class="colon">:</span>
+              <div class="unit"><span class="n" data-h>00</span><span class="u">Hours</span></div>
+              <span class="colon">:</span>
+              <div class="unit"><span class="n" data-m>00</span><span class="u">Minutes</span></div>
+              <span class="colon">:</span>
+              <div class="unit"><span class="n" data-s>00</span><span class="u">Seconds</span></div>
+            </div>
+            <a class="ac-date" href="#scholarship">January 1, 2027 · See the awards →</a>
+          </div>
         </div>
 
         <div class="reserve">
@@ -1239,6 +1259,29 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
       if (current !== "home") { location.hash = "home"; setTimeout(go, 60); } else go();
     });
   });
+
+  // ---- Countdown to Visionary Award applications: Jan 1, 2027, midnight Central ----
+  var cd = document.querySelector("[data-countdown]");
+  if (cd) {
+    var target = new Date("2027-01-01T00:00:00-06:00").getTime();
+    var pad = function (n) { return String(n).padStart(2, "0"); };
+    var timer;
+    var tick = function () {
+      var ms = Math.max(0, target - Date.now());
+      var s = Math.floor(ms / 1000);
+      cd.querySelector("[data-d]").textContent = pad(Math.floor(s / 86400));
+      cd.querySelector("[data-h]").textContent = pad(Math.floor(s % 86400 / 3600));
+      cd.querySelector("[data-m]").textContent = pad(Math.floor(s % 3600 / 60));
+      cd.querySelector("[data-s]").textContent = pad(s % 60);
+      if (ms === 0) {
+        cd.closest(".app-count").classList.add("open");
+        document.querySelector("[data-ac-label]").textContent = "Visionary Award applications are open";
+        clearInterval(timer);
+      }
+    };
+    tick();
+    timer = setInterval(tick, 1000);
+  }
 })();
 </script>
 
