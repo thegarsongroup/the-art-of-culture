@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="The Art of Culture by Elijah Garley is sold out. All 5,000 copies sold. Read our thank-you to the community, shop the collection, and learn about the $2,000 Visionary Awards.">
+<meta name="description" content="The Art of Culture by Elijah Garley is sold out. Read our thank-you to the community, shop the collection, and learn about the $2,000 Visionary Awards.">
 <meta name="theme-color" content="#0D2B45">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theartofculture.org/">
 <link rel="canonical" href="https://theartofculture.org/">
 <meta property="og:title" content="The Art of Culture by Elijah Garley">
-<meta property="og:description" content="Sold out. All 5,000 copies sold. Thank you to our community.">
+<meta property="og:description" content="Sold out. Thank you to our community.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F2E6D5'/%3E%3Ctext x='32' y='30' font-family='Impact,Arial Narrow,sans-serif' font-size='28' text-anchor='middle' fill='%23B22222'%3ETA%3C/text%3E%3Ctext x='32' y='58' font-family='Impact,Arial Narrow,sans-serif' font-size='28' text-anchor='middle' fill='%230D2B45'%3EOC%3C/text%3E%3C/svg%3E">
 <title>The Art of Culture</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -493,13 +493,13 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
   footer.site-foot { padding-bottom: 64px; }
 }
 /* ---------- Sold out ---------- */
-.sold-stamp { position: absolute; z-index: 2; right: 4%; top: 36%; transform: rotate(-14deg); padding: 6px 16px; border: 4px double var(--red); background: rgba(242, 230, 213, .92); color: var(--red); font-family: var(--display); font-size: clamp(26px, 5svh, 52px); line-height: 1; letter-spacing: .06em; box-shadow: 0 10px 20px -10px rgba(0, 0, 0, .5); pointer-events: none; }
+.sold-stamp { position: absolute; z-index: 2; right: -9%; top: 5%; transform: rotate(9deg); white-space: nowrap; padding: 6px 16px; border: 4px double var(--red); background: rgba(242, 230, 213, .92); color: var(--red); font-family: var(--display); font-size: clamp(26px, 5svh, 52px); line-height: 1; letter-spacing: .06em; box-shadow: 0 10px 20px -10px rgba(0, 0, 0, .5); pointer-events: none; }
 .cover-hold { position: relative; justify-self: center; }
 .launch .sold-big { margin: 0; font-family: var(--display); font-size: clamp(56px, 11svh, 120px); line-height: .85; letter-spacing: .02em; color: var(--red); text-shadow: 0 10px 18px rgba(13, 43, 69, .22); }
 .launch .sold-sub { margin: 0; font-size: clamp(10px, 1.5svh, 12px); font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--navy); }
 .btn.sold, .btn.sold:hover { background: var(--ink); border-color: var(--ink); cursor: default; }
 .thanks { scroll-margin-top: calc(var(--head-h) + 8px); border-top: 1px solid var(--rule); background: rgba(255, 255, 255, .22); }
-.thanks-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 72px); padding-block: clamp(40px, 6vw, 72px); align-items: start; }
+.thanks-inner { display: grid; grid-template-columns: minmax(0, 1fr); max-width: 820px; gap: clamp(18px, 3vw, 28px); padding-block: clamp(40px, 6vw, 72px); align-items: start; }
 .thanks-head h2 { margin: 10px 0 0; font-family: var(--display); font-weight: 400; font-size: clamp(64px, 9vw, 120px); line-height: .85; color: var(--navy); }
 .thanks-head h2 b { color: var(--red); font-weight: 400; }
 .thanks-stat { display: inline-grid; margin-top: 20px; padding: 12px 18px; background: var(--navy); color: var(--cream); }
@@ -508,8 +508,16 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
 .letter { max-width: 62ch; font-family: var(--serif); font-size: 18px; line-height: 1.7; color: var(--body-ink); }
 .letter p { margin: 0 0 14px; }
 .letter .sig { margin-top: 22px; font-style: italic; }
-.letter .sig span { font-style: normal; font-family: var(--display); font-size: 30px; letter-spacing: .03em; color: var(--navy); }
-@media (max-width: 860px) { .thanks-inner { grid-template-columns: minmax(0, 1fr); } }
+.letter .sig span { display: inline-block; margin-top: 4px; font-family: var(--serif); font-style: italic; font-size: 40px; line-height: 1; color: var(--navy); }
+.letter .sig span b { color: var(--red); font-weight: 400; }
+@media (max-width: 560px) {
+  nav.tabs { gap: 2px 14px; }
+  nav.tabs a { font-size: 10.5px; letter-spacing: .13em; }
+  .byline { letter-spacing: .12em; }
+  .inspired { letter-spacing: .16em; }
+  .hero .sold-stamp { font-size: 17px; padding: 4px 9px; border-width: 3px; right: -12%; }
+  .letter .sig span { font-size: 36px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
@@ -550,7 +558,7 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
 
 <div class="countbar" id="countbar" hidden>
   <div class="wrap countbar-row">
-    <span class="cb-label"><svg class="cb-star" aria-hidden="true"><use href="#star"/></svg>The Art of Culture is <em>sold out</em> · All 5,000 copies</span>
+    <span class="cb-label"><svg class="cb-star" aria-hidden="true"><use href="#star"/></svg>The Art of Culture is <em>sold out</em> · Thank you</span>
     <a class="cb-link" href="#home" data-thanks>Read our thank-you →</a>
   </div>
 </div>
@@ -604,7 +612,6 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
         <div class="thanks-head">
           <p class="eyebrow">A note to our community</p>
           <h2 id="thanks-title">Thank <b>You</b></h2>
-          <div class="thanks-stat"><strong>5,000</strong><span>Copies sold</span></div>
         </div>
         <div class="letter">
           <p>To our community,</p>
@@ -612,7 +619,8 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
           <p>To everyone who bought a copy, pre-ordered, shared a post, told a friend or showed up for this rollout: you made this happen. This book is about the roots that shape us and the culture we carry forward, and you showed us exactly what that looks like.</p>
           <p>If you pre-ordered, your copy is reserved and we'll keep you updated every step of the way. If you missed this run, join our list so you're the first to hear what's next.</p>
           <p>Ideas. Roots. Progress. We're just getting started.</p>
-          <p class="sig">With gratitude,<br><span>Elijah Garley</span></p>
+          <p class="sig">With gratitude,<br><span>elijah<b>.</b></span></p>
+          <button class="btn ghost" type="button" data-open-waitlist="Thank-you letter">Join the list</button>
         </div>
       </div>
     </section>
@@ -631,7 +639,7 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
           <li><b>Young Visionary Award · $1,000</b><span>Ages 19 &amp; Under</span></li>
           <li><b>Visionary Award · $1,000</b><span>Open to All Ages</span></li>
         </ul>
-        <span class="btn enter">Enter now</span>
+        <span class="btn enter">Learn more</span>
       </a>
       <a class="tile" href="#signup">
         <span class="flagbar"></span>
@@ -646,7 +654,6 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
         <blockquote>Ideas. Roots.<br><b>Progress.</b></blockquote>
         <div>
           <p><em>The Art of Culture</em> is a story about heritage, identity and the family roots that shape who we become, inspired by the Garley family.</p>
-          <p class="draft">Draft copy · send me the real book description</p>
         </div>
       </div>
     </div>
@@ -663,12 +670,11 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
         <p class="eyebrow">The Book</p>
         <h1>The <b>Art</b> of Culture</h1>
         <p class="byline">By Elijah Garley</p>
-        <p class="lead">A story of heritage, identity and family, inspired by the Garley family. All 5,000 copies have sold out. Thank you for making this launch one to remember.</p>
+        <p class="lead">A story of heritage, identity and family, inspired by the Garley family. The book is sold out. Thank you for making this launch one to remember.</p>
         <div class="price-row">
           <span class="btn sold" aria-disabled="true">Sold out</span>
           <button class="btn ghost" type="button" data-open-waitlist="Shop (sold out)">Join the list for updates</button>
         </div>
-        <div class="mini-count"><strong>5,000</strong> copies sold</div>
       </div>
     </div>
 
@@ -881,7 +887,7 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
         <p class="eyebrow">Stay connected</p>
         <h1 class="page-title">Stay in <b>the Loop</b></h1>
         <p class="lead">The book is sold out, but the story is just getting started. Leave your details for updates on pre-orders, merch and what's next.</p>
-        <div class="mini-count"><strong>Sold out</strong> · 5,000 copies</div>
+        <div class="mini-count"><strong>Sold out</strong> · Thank you</div>
       </div>
       <form class="panel signup-form" id="wl" data-source="Sign Up page" novalidate>
         <div class="row2">
@@ -1006,7 +1012,7 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
     <div class="wm-view" data-view="form">
       <span class="flagbar"></span>
       <h2 id="wl-modal-title">Stay in the Loop with <b>The Art of Culture</b></h2>
-      <p class="wm-sub">All 5,000 copies are sold out. Thank you! Join our list for updates on pre-orders, merch and our $2,000 in Visionary Awards.</p>
+      <p class="wm-sub">The book is sold out. Thank you! Join our list for updates on pre-orders, merch and our $2,000 in Visionary Awards.</p>
       <form class="signup-form" id="wl-modal-form" data-source="Pop-up" novalidate>
         <div class="row2">
           <div class="field"><label for="m-first">First name</label><input id="m-first" name="firstName" autocomplete="given-name" required></div>
@@ -1027,14 +1033,14 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
     <div class="wm-view wm-success" data-view="success" hidden>
       <svg class="star big-star" aria-hidden="true"><use href="#star"/></svg>
       <h2 tabindex="-1">You're on the list!</h2>
-      <p>Thank you for joining The Art of Culture waitlist. We'll keep you updated on the book launch and upcoming Visionary Awards.</p>
+      <p>Thank you for joining The Art of Culture waitlist. We'll keep you updated on what's next and the upcoming Visionary Awards.</p>
       <button class="btn" type="button" data-close-modal>Keep exploring</button>
     </div>
   </div>
 </dialog>
 
 <button class="sticky-join" id="sticky-join" type="button" data-open-waitlist="Sticky button" hidden>
-  <svg class="star" aria-hidden="true"><use href="#star"/></svg>Join Waitlist
+  <svg class="star" aria-hidden="true"><use href="#star"/></svg>Join the List
 </button>
 
 <script>
@@ -1208,7 +1214,7 @@ footer.site-foot::before { content: ""; display: block; height: 8px; background:
             successView.hidden = false;
             successView.querySelector("h2").focus();
           } else {
-            say("You're on the list! Thank you for joining The Art of Culture waitlist. We'll keep you updated on the book launch and upcoming Visionary Awards.");
+            say("You're on the list! Thank you for joining The Art of Culture waitlist. We'll keep you updated on what's next and the upcoming Visionary Awards.");
           }
         })
         .catch(function () {
